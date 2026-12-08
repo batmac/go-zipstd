@@ -2,7 +2,7 @@ module github.com/batmac/zipstd
 
 go 1.25
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/SaveTheRbtz/zstd-seekable-format-go v0.6.1
